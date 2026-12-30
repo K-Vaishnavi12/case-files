@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katula Vaishnavi | Case Files in Data Engineering &amp; Applied AI</title>
+  <meta name="description" content="Katula Vaishnavi builds data engineering and applied AI projects: change data capture, data warehousing, retrieval-augmented QA and more, presented as case files from problem to result." />
+  <meta name="author" content="Katula Vaishnavi" />
+  <meta property="og:title" content="Katula Vaishnavi | Case Files" />
+  <meta property="og:description" content="Turning messy data and hard problems into systems you can check. Data engineering and applied AI projects, told as case files." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#f7f4ee" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b2747'/%3E%3Ctext x='16' y='22' font-family='Georgia' font-size='16' font-style='italic' fill='%23f7f4ee' text-anchor='middle'%3Ekv%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Primary">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">kv</span>
+        <span class="brand-text">Katula Vaishnavi <span class="brand-sub mono">/ case files</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Menu</span><span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#cases">Cases</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#activity">Activity</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cta" data-link="resume" href="#">Resume</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="file-label mono"><span>File 00</span> Introduction</p>
+          <h1 id="hero-title" class="display">
+            Turning messy data and hard problems into systems you can <em>check</em>.
+          </h1>
+          <p class="hero-intro">
+            I'm Katula Vaishnavi. I build data engineering and applied AI projects, from pipelines that survive a re-run
+            to models that are measured honestly, and I'm looking to grow as a software engineer.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-solid" href="#cases">Explore my work</a>
+            <a class="btn btn-line" data-link="resume" href="#">Resume</a>
+          </div>
+          <ul class="link-row" id="hero-links" aria-label="Profiles"></ul>
+        </div>
+
+        <aside class="board" aria-labelledby="board-title">
+          <p class="board-head mono" id="board-title">Case index</p>
+          <ol class="board-list" id="board-list"></ol>
+          <p class="board-foot mono">Select a case to open its file</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CASES -->
+    <section class="section" id="cases" aria-labelledby="cases-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="file-label mono"><span>File 01</span> Case files</p>
+          <h2 id="cases-title" class="display-sm">Every project starts with a problem.</h2>
+          <p class="section-lede">Each case opens with what was broken or unknown, then shows the approach, the build and what came out of it.</p>
+        </header>
+        <div class="case-grid" id="case-grid"></div>
+        <noscript>
+          <p class="noscript">Case files need JavaScript. You can browse every project on
+            <a href="https://github.com/K-Vaishnavi12">GitHub</a>.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- ABOUT + SKILLS -->
+    <section class="section section-paper" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div>
+          <p class="file-label mono"><span>File 02</span> About</p>
+          <h2 id="about-title" class="display-sm">A builder who likes proof.</h2>
+          <div class="prose">
+            <p>
+              I'm drawn to the point where software meets data. I like taking an unclear problem, breaking it into
+              steps, and building something that runs end to end.
+            </p>
+            <p>
+              Most of my projects are in data engineering and applied AI: change data capture, warehousing, retrieval and
+              evaluation. What ties them together is a habit of checking my own work with tests, verification scripts and
+              honest metrics. That's the habit I want to bring to a software engineering team.
+            </p>
+          </div>
+        </div>
+
+        <div class="notes">
+          <h3 class="notes-title mono">Lab notes / verified tools</h3>
+          <div id="skills"></div>
+
+          <div class="pending" role="note" aria-labelledby="pending-title">
+            <p class="pending-title mono" id="pending-title">Pending verification</p>
+            <p class="pending-copy">Not listed as skills. Each one moves into the toolkit after it's confirmed (edit <code>js/data.js</code>).</p>
+            <ul class="chips chips-pending" id="pending-skills"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVITY -->
+    <section class="section" id="activity" aria-labelledby="activity-title">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="file-label mono"><span>File 03</span> Problem solving &amp; activity</p>
+          <h2 id="activity-title" class="display-sm">Practice, in the open.</h2>
+        </header>
+        <div class="activity-grid">
+          <article class="activity-card">
+            <p class="activity-tag mono">LeetCode</p>
+            <dl class="stats">
+              <div><dt>Problems solved</dt><dd id="lc-solved"></dd></div>
+              <div><dt>Profile rank</dt><dd id="lc-rank"></dd></div>
+            </dl>
+            <a class="text-link" data-link="leetcode" href="#">View LeetCode profile</a>
+          </article>
+          <article class="activity-card">
+            <p class="activity-tag mono">GitHub</p>
+            <p class="activity-copy">Source code for every case on this page, along with other experiments.</p>
+            <a class="text-link" data-link="github" href="#">View GitHub profile</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="file-label mono"><span>File 04</span> Contact</p>
+          <h2 id="contact-title" class="display-sm">Have a problem worth opening a file on?</h2>
+          <p class="section-lede">I'm open to software engineering internship opportunities. Email is the quickest way to reach me.</p>
+          <a class="btn btn-solid" id="email-btn" href="#">Email me</a>
+        </div>
+        <ul class="contact-list" id="contact-list"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> Katula Vaishnavi</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <!-- CASE READER -->
+  <dialog class="reader" id="reader" aria-labelledby="reader-title">
+    <article class="reader-inner">
+      <header class="reader-head">
+        <p class="file-label mono" id="reader-label"></p>
+        <button class="reader-close" type="button" id="reader-close">
+          <span aria-hidden="true">&times;</span><span class="sr-only">Close case</span>
+        </button>
+      </header>
+      <h2 class="display-sm" id="reader-title"></h2>
+      <p class="reader-project mono" id="reader-project"></p>
+      <ol class="log" id="reader-log"></ol>
+      <div class="reader-foot">
+        <ul class="chips" id="reader-stack" aria-label="Technologies"></ul>
+        <div class="reader-links" id="reader-links"></div>
+      </div>
+    </article>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
