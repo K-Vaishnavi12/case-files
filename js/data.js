@@ -17,7 +17,7 @@ window.SITE = {
   },
 
   leetcode: {
-    solved: null,
+    solved: "130+",
     rank: null,
   },
 
