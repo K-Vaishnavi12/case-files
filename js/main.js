@@ -139,7 +139,7 @@
 
   /* ---------- LeetCode ---------- */
   $("#lc-solved").append(leetcode.solved ?? placeholder("Add verified count"));
-  $("#lc-rank").append(leetcode.rank ?? placeholder("Add verified rank"));
+  $("#lc-rating").append(leetcode.contestRating ?? placeholder("Add contest rating"));
 
   /* ---------- Contact ---------- */
   const emailBtn = $("#email-btn");

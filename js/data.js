@@ -1,7 +1,7 @@
 /*
  * All editable site content lives here.
  * - Set a link to null to show a "placeholder" label instead of a link.
- * - Leetcode stats: replace null with your verified values, e.g. solved: "135".
+ * - Leetcode stats: set to null to show a placeholder instead.
  * - Optional skills: set confirmed: true only for skills you can back up.
  */
 window.SITE = {
@@ -18,7 +18,7 @@ window.SITE = {
 
   leetcode: {
     solved: "130+",
-    rank: null,
+    contestRating: "1552 (top ~32%)",
   },
 
   skills: [
